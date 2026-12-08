@@ -2,15 +2,6 @@
 
 [← Back to index](README.md)
 
-## Definitions
-
-- Repository: A project folder tracked by Git.
-- Commit: A saved snapshot of your project.
-- Working directory: The files currently on your machine.
-- Staging area: The prepared changes before a commit.
-- Branch: A separate line of development.
-- Remote: The GitHub version of the repository.
-
 ## Step 1 — Configure Git (One Time Only)
 
 > **Use it when:** you just installed Git on a new laptop and haven't committed anything yet.
@@ -130,34 +121,6 @@ git log
 git log --oneline
 git log --oneline --graph --all
 ```
-## About gitignore
-.gitignore is a file that tells Git which files or folders not to track or upload to GitHub.
-
-Think of it as a “Do Not Upload” list.
-
-Example:
-node_modules/
-.env
-*.log
-dist/
-
-Why use it ?
-
-**Protect secrets**: .env may contain API keys and passwords.
-**Avoid unnecessary files**: node_modules/ can contain thousands of dependency files.
-**Keep the repository clean**: Ignore logs, build files, and temporary files.
-
-Example project:
-project/
-├── index.js        tracked
-├── package.json    tracked
-├── .env            ignored
-├── node_modules/   ignored
-└── error.log       ignored
-
-Important : .gitignore only prevents untracked files from being added. It does not automatically stop tracking a file that was already committed
-
-
 
 ---
 Next: [Lab 2 — Undoing Changes](Lab2-Undoing-Changes.md)
