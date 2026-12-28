@@ -2,6 +2,26 @@
 
 This training is split into 7 labs, each in its own README file. Work through them in order.
 
+## Prerequisites
+- Git installed and configured (`user.name` and `user.email`)
+- A GitHub account
+- Visual Studio Code (with the built-in terminal)
+
+## How to Use This Training
+1. Fork or clone this repository to your machine.
+2. Open the folder in VS Code.
+3. Complete the labs in order using the table below.
+
+## Troubleshooting
+<details>
+<summary>Quick checks if you get stuck</summary>
+
+- `git status` — see modified/staged files
+- `git remote -v` — verify your `origin` URL
+- `git log --oneline -n 5` — inspect recent commits
+
+</details>
+
 | Lab | Topic | File |
 |---|---|---|
 | Lab 1 | Initial Setup & First Commits (Steps 1–7) | [Lab1-Initial-Setup-First-Commits.md](Lab1-Initial-Setup-First-Commits.md) |
