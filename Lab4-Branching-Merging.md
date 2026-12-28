@@ -14,6 +14,8 @@ git branch                          # see current branches
 git checkout -b feature/login       # create and switch
 git branch                          # confirm you are on new branch
 ```
+Create a Branch from a Specific Commit
+git branch <branch-name> <SHA>
 
 ## Step 17 — Work on Branch & Commit
 
