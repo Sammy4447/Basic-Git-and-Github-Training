@@ -124,5 +124,15 @@ Open `hello.txt` in VSCode — the line is completely gone ✅
 ## step 11- Git Revert – Undo an Old Commit While Keeping History
 
 git revert <SHA>
+## Bonus — Fix or Recover a Commit (amend, reflog)
+
+> **Use `--amend`** to fix your last commit's message, only if you haven't pushed it. **Use `reflog`** to find a commit you lost with `reset --hard`.
+
+```bash
+git commit --amend -m "correct message"   # replace the last commit's message
+git reflog                                # find the lost commit's hash
+git branch rescue a1b2c3d                 # bring it back on a new branch
+```
+
 ---
 Next: [Lab 3 — GitHub Basics](Lab3-GitHub-Basics.md)
