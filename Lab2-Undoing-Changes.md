@@ -121,5 +121,8 @@ git log --oneline             # commit removed ✅
 
 Open `hello.txt` in VSCode — the line is completely gone ✅
 
+## step 11- Git Revert – Undo an Old Commit While Keeping History
+
+git revert <SHA>
 ---
 Next: [Lab 3 — GitHub Basics](Lab3-GitHub-Basics.md)
