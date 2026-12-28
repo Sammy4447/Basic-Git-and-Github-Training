@@ -15,6 +15,8 @@ git tag -a v1.0.0 -m "first release"
 git tag                             # v1.0.0 appears ✅
 git push origin --tags              # push to GitHub
 ```
+Create an Annotated Tag on a Specific Commit
+git tag -a v2.0.0 <SHA> -m "Version 2.0.0"
 
 Go to GitHub → Tags — `v1.0.0` is visible ✅
 
